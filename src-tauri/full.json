@@ -1,0 +1,23 @@
+{
+  "productName": "4MAT Full Test",
+  "mainBinaryName": "4MAT-Full-Test",
+  "identifier": "app.fourmat.desktop.fulltest",
+  "build": {
+    "beforeBuildCommand": "node scripts/check-resources.mjs && npm run build && python scripts/controle-confidentialite.py build",
+    "frontendDist": "../dist",
+    "features": []
+  },
+  "bundle": {
+    "resources": {
+      "full-bin/deno.exe": "resources/bin/deno.exe",
+      "full-bin/ffmpeg.exe": "resources/bin/ffmpeg.exe",
+      "full-bin/ffprobe.exe": "resources/bin/ffprobe.exe",
+      "full-bin/yt-dlp.exe": "resources/bin/yt-dlp.exe"
+    },
+    "windows": {
+      "nsis": {
+        "startMenuFolder": "4MAT Full Test"
+      }
+    }
+  }
+}

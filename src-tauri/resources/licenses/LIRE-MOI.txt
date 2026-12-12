@@ -1,0 +1,99 @@
+4MAT • Composants pour Windows x64
+
+Créé par Marco Lancellotti
+Created by Marco Lancellotti
+Code original autorisé de 4MAT sous GPL-3.0-only, sans garantie dans
+les limites de la loi. Voir 4MAT-GPL-3.0.txt dans ce dossier.
+The original code licensed by the project is GPL-3.0-only. Provided
+without warranty to the extent permitted by law. See 4MAT-GPL-3.0.txt.
+Les composants tiers conservent leurs licences. Third-party terms apply.
+Tailwind CSS 4.3.5 • Tailwind-MIT.txt
+
+Dans l’édition légère, les quatre outils décrits ci-dessous sont
+obtenus séparément après accord ou importés depuis un dossier local.
+Leurs notices et les éléments de vérification accompagnent 4MAT.
+Dans la variante de développement complète, les quatre programmes sont inclus.
+Les deux variantes incluent le frontal, les composants liés à 4MAT
+et l’amorceur Evergreen de Microsoft.
+
+yt-dlp 2026.12.06
+Le binaire Windows officiel regroupe Python, yt-dlp-ejs 0.9.0 et les
+dépendances de l’extracteur. L’ensemble PyInstaller est distribué sous
+GPLv3 ou ultérieure. Le code de yt-dlp seul est sous Unlicense. Les textes,
+attributions et adresses des projets tiers figurent dans yt-dlp-third-party.txt.
+L’archive Windows contient CPython 3.14.10, sqlite3.dll 3.50.4 et le module
+curl_cffi. L’index local des sources comprend CPython, SQLite et les recettes
+identifiées. Les intrants exacts de certaines DLL des wheels restent à confirmer.
+Publication et archive des sources
+https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06
+https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.tar.gz
+https://github.com/yt-dlp/ejs
+
+FFmpeg et ffprobe 9.1
+Le paquet Windows 64 bits Essentials de Gyan utilise notamment libx264,
+libmp3lame et l’encodeur AAC de FFmpeg. Les deux programmes sont distribués
+sous GPLv3. FFmpeg-build.txt donne la configuration de compilation, la
+révision de FFmpeg et les révisions externes identifiées par Gyan. Plusieurs
+dépendances statiques supplémentaires et la recette complète du constructeur
+restent à rapprocher des exécutables. Le texte GPLv3
+figure dans FFmpeg-GPL.txt.
+https://github.com/GyanD/codexffmpeg/releases/tag/9.1
+https://github.com/FFmpeg/FFmpeg/commit/74e4393595
+https://www.gyan.dev/ffmpeg/builds/
+
+Deno 2.9.9
+L’exécutable officiel Deno embarque V8 15.8.62.23-rusty et TypeScript 6.0.3.
+La licence MIT de Deno et les avis de V8, TypeScript, de la couche de
+compatibilité Node et de WebGPU accompagnent ce fichier. La publication
+d’origine fournit son archive de sources et le verrou de ses dépendances.
+https://github.com/denoland/deno/releases/tag/v2.9.9
+https://github.com/denoland/deno/releases/download/v2.9.9/deno_src.tar.gz
+https://github.com/denoland/deno/blob/v2.9.9/Cargo.lock
+
+Interface et moteur de l’application
+Les attributions issues des paquets JavaScript et Rust sont rassemblées
+dans Dependencies.txt. Les composants externes sont exécutés localement
+comme programmes distincts.
+Rust-Supplement.txt complète sept entrées de l’inventaire avec leurs révisions,
+les textes de licence retrouvés et la réserve de provenance sur cx448.
+Le chargeur statique du SDK Microsoft.Web.WebView2 1.0.3800.47 est accompagné
+des fichiers WebView2-SDK-LICENSE.txt et WebView2-SDK-NOTICE.txt de ce paquet.
+
+Installateur Windows
+Le paquet utilise NSIS 3.13 et son module de compression LZMA. NSIS-COPYING.txt
+reproduit les licences du constructeur et l’exception de liaison LZMA.
+Le module nsis_tauri_utils 0.6.1 est accompagné de ses textes MIT et Apache 2.0.
+L’amorceur Evergreen fourni par Microsoft porte sa signature Authenticode.
+https://nsis.sourceforge.io/License
+https://github.com/tauri-apps/nsis-tauri-utils/releases/tag/nsis_tauri_utils-v0.6.1
+https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution
+
+Préparation des outils de l’édition légère
+
+Le programme reçoit les fichiers publiés par les trois fournisseurs.
+Les contrôles SHA-256 sont intégrés au programme. Les sommes de yt-dlp
+sont également authentifiées par la signature OpenPGP du projet.
+Le ZIP Essentials de Gyan est lu localement avec flate2 1.1.11, dont les
+avis MIT et Apache sont présents dans Dependencies.txt. Aucune autre
+application de décompression n’est requise.
+
+Sources MPL 2.0 de l’inventaire Rust, y compris les outils de construction
+MPL 2.0 source files for the Rust inventory, including build tools
+Ces paquets sont utilisés sans modification. Les empreintes SHA-256
+correspondent au verrou Cargo.lock. Texte et conditions de la MPL
+https://www.mozilla.org/MPL/2.0/
+
+https://static.crates.io/crates/cssparser/cssparser-0.38.0.crate
+11119743ad110e8c1bdccd930d7f5c30c99e5fc76a7b63ec9807e84eef0c5f59
+
+https://static.crates.io/crates/cssparser-macros/cssparser-macros-0.7.1.crate
+d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a
+
+https://static.crates.io/crates/dtoa-short/dtoa-short-0.3.5.crate
+cd1511a7b6a56299bd043a9c167a6d2bfb37bf84a6dfceaba651168adfb43c87
+
+https://static.crates.io/crates/option-ext/option-ext-0.2.0.crate
+04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d
+
+https://static.crates.io/crates/selectors/selectors-0.41.0.crate
+8322aebea94a6cc288ff884e8a49bdbceef60206c400c6c46d22e62fc4fd91a6

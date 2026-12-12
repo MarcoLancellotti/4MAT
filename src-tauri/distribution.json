@@ -1,0 +1,12 @@
+{
+  "productName": "4MAT",
+  "identifier": "app.fourmat.desktop",
+  "bundle": {
+    "publisher": "4MAT",
+    "windows": {
+      "nsis": {
+        "startMenuFolder": "4MAT"
+      }
+    }
+  }
+}

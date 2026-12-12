@@ -1,0 +1,62 @@
+/* Reference colours stay constant. Text, neutral surfaces and state colours adapt. */
+:root {
+  --brand: #ff7a45;
+  --action: var(--brand);
+  --action-hover: #ff996e;
+  --action-pressed: #ee6934;
+  --on-action: #211b18;
+  --danger-fill: #a13730;
+  --danger-border: #b74840;
+  --on-danger: #ffffff;
+
+  color-scheme: dark;
+  --brand-letters: #f3f4f6;
+  --bg: #141618;
+  --sidebar: #17191b;
+  --panel: #1b1e20;
+  --raised: #222528;
+  --inset: #141618;
+  --text: #f4f3ef;
+  --muted: #a9afb3;
+  --dim: #989ea3;
+  --line: #33373a;
+  --subline: #2b2e31;
+  --control-line: #747d81;
+  --accent-ink: #ff996e;
+  --selection: #392b25;
+  --selection-edge: #805c4b;
+  --focus: #ffad88;
+  --track: #3a4043;
+  --hero: #1d2123;
+  --hero-title: var(--brand);
+  --hero-underline: transparent;
+  --green: #99ceab;
+  --warning: #f2c66e;
+  --red: #ffa19a;
+}
+:root[data-palette="light"] {
+  color-scheme: light;
+  --brand-letters: #151719;
+  --bg: #f4f3ef;
+  --sidebar: #ebeae5;
+  --panel: #fcfbf8;
+  --raised: #efece7;
+  --inset: #f6f5f1;
+  --text: #252723;
+  --muted: #555c5b;
+  --dim: #616965;
+  --line: #d0d1c9;
+  --subline: #ddded6;
+  --control-line: #808580;
+  --accent-ink: #272a28;
+  --selection: #fff0e8;
+  --selection-edge: #8a807b;
+  --focus: #40484a;
+  --track: #474d50;
+  --hero: #e7e8e1;
+  --hero-title: var(--text);
+  --hero-underline: var(--brand);
+  --green: #29613d;
+  --warning: #755300;
+  --red: #a13228;
+}

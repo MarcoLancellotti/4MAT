@@ -1,0 +1,4 @@
+LICENSE -text
+visuels/** -text
+src-tauri/resources/** -text
+tests/fixtures/update/** -text

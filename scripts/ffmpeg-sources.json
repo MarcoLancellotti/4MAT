@@ -1,0 +1,113 @@
+[
+  {
+    "archive": "gnutls-3.8.13.tar.xz",
+    "component": "gnutls",
+    "revision": "3.8.13",
+    "sha256": "ffed8ec1bf09c2426d4f14aae377de4753b53e537d685e604e99a8b16ca9c97e",
+    "origin": "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.13.tar.xz",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "AUTHORS",
+      "COPYING",
+      "COPYING.LESSERv2"
+    ],
+    "match": "version repérée dans les deux programmes"
+  },
+  {
+    "archive": "gmp-6.3.0.tar.xz",
+    "component": "gmp",
+    "revision": "6.3.0",
+    "sha256": "a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898",
+    "origin": "https://ftp.gnu.org/gnu/gmp/gmp-6.3.0.tar.xz",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING",
+      "COPYING.LESSERv3",
+      "AUTHORS",
+      "COPYINGv3",
+      "COPYINGv2"
+    ],
+    "match": "version repérée dans les deux programmes"
+  },
+  {
+    "archive": "zlib-1.3.2.tar.xz",
+    "component": "zlib",
+    "revision": "1.3.2",
+    "sha256": "d7a0654783a4da529d1bb793b7ad9c3318020af77667bcae35f95d0e42a792f3",
+    "origin": "https://github.com/madler/zlib/releases/download/v1.3.2/zlib-1.3.2.tar.xz",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE"
+    ],
+    "match": "version repérée dans les deux programmes"
+  },
+  {
+    "archive": "bzip2-1.0.8.tar.gz",
+    "component": "bzip2",
+    "revision": "1.0.8",
+    "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+    "origin": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE"
+    ],
+    "match": "version repérée dans les deux programmes"
+  },
+  {
+    "archive": "fontconfig-2.18.4.tar.gz",
+    "component": "fontconfig",
+    "revision": "2.18.4",
+    "sha256": "cecf4125622ed674d5630b6deaeff43e3695afe197bdcc560363a1820d858112",
+    "origin": "https://gitlab.freedesktop.org/fontconfig/fontconfig/-/archive/2.18.4/fontconfig-2.18.4.tar.gz",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "AUTHORS",
+      "COPYING"
+    ],
+    "match": "recette MSYS2 candidate, version liée à confirmer"
+  },
+  {
+    "archive": "libiconv-1.19.1.tar.gz",
+    "component": "libiconv",
+    "revision": "1.19.1",
+    "sha256": "9a06844846d664d7122161700c10a64480d7c7bcead3091925a785b38c91edab",
+    "origin": "https://ftp.gnu.org/pub/gnu/libiconv/libiconv-1.19.1.tar.gz",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING.LIB",
+      "AUTHORS",
+      "libcharset/COPYING.LIB",
+      "COPYING"
+    ],
+    "match": "recette MSYS2 candidate, version liée à confirmer"
+  },
+  {
+    "archive": "libxml2-2.15.4.tar.xz",
+    "component": "libxml2",
+    "revision": "2.15.4",
+    "sha256": "98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821",
+    "origin": "https://download.gnome.org/sources/libxml2/2.15/libxml2-2.15.4.tar.xz",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "Copyright"
+    ],
+    "match": "recette MSYS2 candidate, version liée à confirmer"
+  },
+  {
+    "archive": "xz-5.8.4.tar.xz",
+    "component": "xz",
+    "revision": "5.8.4",
+    "sha256": "4ce24038fd4221e0d13bc1a2de7a4db56e90b92b3bf75321f6c14be73f65de4b",
+    "origin": "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.xz",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "AUTHORS",
+      "COPYING",
+      "COPYING.0BSD",
+      "COPYING.GPLv2",
+      "COPYING.GPLv3",
+      "COPYING.LGPLv2.1"
+    ],
+    "match": "chaîne de version sans identification certaine"
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "4MAT RC1",
+  "version": "1.0.10",
+  "identifier": "app.fourmat.desktop.rc1",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "node scripts/check-resources.mjs --light && npm run build -- --outDir dist-light && python -B scripts/controle-confidentialite.py light",
+    "frontendDist": "../dist-light",
+    "features": [
+      "light-engines"
+    ]
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "create": false,
+        "title": "4MAT",
+        "width": 1180,
+        "height": 780,
+        "minWidth": 450,
+        "minHeight": 360,
+        "center": true,
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src 'self' ipc: http://ipc.localhost; img-src 'self' asset: http://asset.localhost https://asset.localhost; media-src 'self' fourmat-media: http://fourmat-media.localhost https://fourmat-media.localhost; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'",
+      "assetProtocol": {
+        "enable": true,
+        "scope": []
+      }
+    }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "",
+      "requireSignedVersion": true
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "publisher": "4MAT",
+    "resources": {
+      "resources/licenses/4MAT-GPL-3.0.txt": "resources/licenses/4MAT-GPL-3.0.txt",
+      "resources/licenses/Deno-MIT.md": "resources/licenses/Deno-MIT.md",
+      "resources/licenses/Deno-node.txt": "resources/licenses/Deno-node.txt",
+      "resources/licenses/Deno-undici.txt": "resources/licenses/Deno-undici.txt",
+      "resources/licenses/Deno-webgpu.md": "resources/licenses/Deno-webgpu.md",
+      "resources/licenses/Tailwind-MIT.txt": "resources/licenses/Tailwind-MIT.txt",
+      "resources/licenses/Dependencies.txt": "resources/licenses/Dependencies.txt",
+      "resources/licenses/FFmpeg-GPL.txt": "resources/licenses/FFmpeg-GPL.txt",
+      "resources/licenses/FFmpeg-Complement.txt": "resources/licenses/FFmpeg-Complement.txt",
+      "resources/licenses/FFmpeg-build.txt": "resources/licenses/FFmpeg-build.txt",
+      "resources/licenses/Inter-OFL.txt": "resources/licenses/Inter-OFL.txt",
+      "resources/licenses/LIRE-MOI.txt": "resources/licenses/LIRE-MOI.txt",
+      "resources/licenses/NSIS-COPYING.txt": "resources/licenses/NSIS-COPYING.txt",
+      "resources/licenses/NSIS-Tauri-Apache-2.0.txt": "resources/licenses/NSIS-Tauri-Apache-2.0.txt",
+      "resources/licenses/NSIS-Tauri-MIT.txt": "resources/licenses/NSIS-Tauri-MIT.txt",
+      "resources/licenses/Rust-Supplement.txt": "resources/licenses/Rust-Supplement.txt",
+      "resources/licenses/SHA2-256SUMS": "resources/licenses/SHA2-256SUMS",
+      "resources/licenses/SHA2-256SUMS.sig": "resources/licenses/SHA2-256SUMS.sig",
+      "resources/licenses/THIRD-PARTY-NOTICES.txt": "resources/licenses/THIRD-PARTY-NOTICES.txt",
+      "resources/licenses/TypeScript-third-party.txt": "resources/licenses/TypeScript-third-party.txt",
+      "resources/licenses/TypeScript.txt": "resources/licenses/TypeScript.txt",
+      "resources/licenses/V8.txt": "resources/licenses/V8.txt",
+      "resources/licenses/WebView2-SDK-LICENSE.txt": "resources/licenses/WebView2-SDK-LICENSE.txt",
+      "resources/licenses/WebView2-SDK-NOTICE.txt": "resources/licenses/WebView2-SDK-NOTICE.txt",
+      "resources/licenses/yt-dlp-Unlicense.txt": "resources/licenses/yt-dlp-Unlicense.txt",
+      "resources/licenses/yt-dlp-third-party.txt": "resources/licenses/yt-dlp-third-party.txt",
+      "resources/versions.json": "resources/versions.json",
+      "resources/yt-dlp-public.asc": "resources/yt-dlp-public.asc"
+    },
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/icon.ico"
+    ],
+    "shortDescription": "Téléchargements vidéo et audio",
+    "windows": {
+      "webviewInstallMode": {
+        "type": "embedBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": [
+          "French"
+        ],
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico",
+        "headerImage": "icons/installer-header.bmp",
+        "sidebarImage": "icons/installer-side.bmp",
+        "startMenuFolder": "4MAT RC1"
+      }
+    }
+  }
+}

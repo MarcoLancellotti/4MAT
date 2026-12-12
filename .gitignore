@@ -1,0 +1,17 @@
+/node_modules/
+/dist/
+/.build/
+/test-output/
+/src-tauri/target/
+/src-tauri/gen/
+/src-tauri/resources/bin/
+__pycache__/
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+*.sqlite*
+
+/src-tauri/full-bin/
+/dist-light/

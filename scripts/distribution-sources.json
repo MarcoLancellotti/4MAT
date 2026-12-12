@@ -1,0 +1,997 @@
+[
+  {
+    "archive": "yt-dlp-2026.12.06.tar.gz",
+    "component": "yt-dlp",
+    "revision": "2026.12.06",
+    "origin": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.tar.gz",
+    "sha256": "cab73de8438ec1e56bd7bc50d7924e56cce46a75927cd58c5ea9ca8ad0676e4f",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "yt-dlp-ejs-0.9.0.tar.gz",
+    "component": "yt-dlp-ejs",
+    "revision": "0.9.0",
+    "origin": "https://files.pythonhosted.org/packages/27/96/c5f49d5956321b53527da3081dba59f09b9485916e03208a66456045b734/yt_dlp_ejs-0.9.0.tar.gz",
+    "sha256": "2a2c83c142f2db31bb088bbd40eb29ea3cd4740d501d7d4d895a7d29f3582561",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "deno-2.9.9.tar.gz",
+    "component": "deno",
+    "revision": "2.9.9",
+    "origin": "https://github.com/denoland/deno/releases/download/v2.9.9/deno_src.tar.gz",
+    "sha256": "c48174b9df60e734a2748b8c3b12d2302b26ab83675b2d1a7f1d79ac1b9edf01",
+    "binary": "Deno",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "archive": "ffmpeg-9.1.tar.gz",
+    "component": "ffmpeg",
+    "revision": "9.1",
+    "origin": "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/74e4393595cf2b5857f0da925c4e0dd74ea306e5",
+    "sha256": "4ae3618b0d38a14bb8f86a6b90de63c4b6b55d4de8e812a4900d07d2188b54de",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING.GPLv2",
+      "COPYING.GPLv3",
+      "COPYING.LGPLv2.1",
+      "COPYING.LGPLv3",
+      "LICENSE.md"
+    ]
+  },
+  {
+    "archive": "components/CPython-v3.14.10.tar.gz",
+    "component": "CPython",
+    "revision": "v3.14.10",
+    "origin": "https://codeload.github.com/python/cpython/tar.gz/v3.14.10",
+    "sha256": "4fae8dc3af30ad4accf6dd20cbd6c80c7882900bb91684072a9ea3475768068c",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/OpenSSL-openssl-3.5.9.tar.gz",
+    "component": "OpenSSL",
+    "revision": "openssl-3.5.9",
+    "origin": "https://codeload.github.com/openssl/openssl/tar.gz/openssl-3.5.9",
+    "sha256": "796831ec533bf41998eaaee9d632d921b8a69f57394fa4086ff01a941113d26d",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "archive": "components/SQLite-python-version-3.50.4.tar.gz",
+    "component": "SQLite-python",
+    "revision": "version-3.50.4",
+    "origin": "https://codeload.github.com/sqlite/sqlite/tar.gz/version-3.50.4",
+    "sha256": "74ed9d2e5930d79564d92b838a61f943a9df01403b51f479fb64ce9aa5dca70d",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "archive": "components/altgraph-0.17.5.tar.gz",
+    "component": "altgraph",
+    "revision": "0.17.5",
+    "origin": "https://files.pythonhosted.org/packages/7e/f8/97fdf103f38fed6792a1601dbc16cc8aac56e7459a9fff08c812d8ae177a/altgraph-0.17.5.tar.gz",
+    "sha256": "c87b395dd12fabde9c99573a9749d67da8d29ef9de0125c7f536699b4a9bc9e7",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/amf-public-headers-v1.5.3.tar.gz",
+    "component": "amf-headers",
+    "revision": "1.5.3-1",
+    "origin": "https://codeload.github.com/GPUOpen-LibrariesAndSDKs/AMF/tar.gz/v1.5.3",
+    "sha256": "fcfac7bcf5d8f1d65117bdeb7bb9147b058516537194b5212f1445591721e0c9",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "archive": "components/aom-e0425ecc02.tar.gz",
+    "component": "aom",
+    "revision": "v3.15.3-196-ge0425ecc02",
+    "origin": "https://codeload.github.com/arthenica/libaom/tar.gz/e0425ecc02",
+    "sha256": "ab33716947371f6590e7f5682390bb1131d861759e851cdda5932ceb06a26f12",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE",
+      "PATENTS"
+    ]
+  },
+  {
+    "archive": "components/avisynth-b5ec8855.tar.gz",
+    "component": "avisynth+",
+    "revision": "v3.7.6-82-gb5ec8855",
+    "origin": "https://codeload.github.com/AviSynth/AviSynthPlus/tar.gz/b5ec8855",
+    "sha256": "b32a75b2f4c825007c00aa7a883d07692d5991347c3e7652f483e225c79552e0",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "avs_core/include/avisynth.h"
+    ]
+  },
+  {
+    "archive": "components/brotli-1.2.1.tar.gz",
+    "component": "brotli",
+    "revision": "1.2.1",
+    "origin": "https://files.pythonhosted.org/packages/cf/81/1546c983678a9b4e77cb4718eaedd1b2caf24a6cdbf1eb8775938d22aff7/brotli-1.2.1.tar.gz",
+    "sha256": "02b2f7b5a83485efe448a44ddf7983def05c3bb1dcf917d4f7154070260e13de",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/cairo-07adef44b.tar.gz",
+    "component": "cairo",
+    "revision": "1.18.6-9-g07adef44b",
+    "origin": "https://codeload.github.com/sailfishos-mirror/cairo/tar.gz/07adef44b",
+    "sha256": "fc51288fb649e9428183a2bbcfe01ef254dff9cc0143163f1a2b5eeead551e9d",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING",
+      "COPYING-LGPL-2.1",
+      "COPYING-MPL-1.1"
+    ]
+  },
+  {
+    "archive": "components/certifi-2026.11.20.tar.gz",
+    "component": "certifi",
+    "revision": "2026.11.20",
+    "origin": "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz",
+    "sha256": "af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/cffi-2.1.1.tar.gz",
+    "component": "cffi",
+    "revision": "2.1.1",
+    "origin": "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz",
+    "sha256": "dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/charset-normalizer-3.5.3.tar.gz",
+    "component": "charset-normalizer",
+    "revision": "3.5.3",
+    "origin": "https://files.pythonhosted.org/packages/c2/c3/cae6d3bdefd96a941ffc247c714ac4babc488a69012e11c058f6c17c6c47/charset_normalizer-3.5.3.tar.gz",
+    "sha256": "a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE",
+      "data/NOTICE.md"
+    ]
+  },
+  {
+    "archive": "components/curl-9637d6b844.tar.gz",
+    "component": "curl",
+    "revision": "curl-8_23_0-379-g9637d6b844",
+    "origin": "https://codeload.github.com/curl/curl/tar.gz/9637d6b844",
+    "sha256": "e1b286062ac5494519b2c594e534700913c04eeb7a81fabb101352822351e516",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "components/curl-impersonate-v2.3.1.tar.gz",
+    "component": "curl-impersonate",
+    "revision": "v2.3.1",
+    "origin": "https://codeload.github.com/lexiforest/curl-impersonate/tar.gz/v2.3.1",
+    "sha256": "7ba6eb87aefa6fb5c0974945e84783bf55faed0d08c70972e3f2807125264451",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/curl_cffi-0.17.0.tar.gz",
+    "component": "curl_cffi",
+    "revision": "0.17.0",
+    "origin": "https://files.pythonhosted.org/packages/96/4c/69074f9797d83a5401b3c6bc58c5de5aad6d1a085d0497b87a093a152e87/curl_cffi-0.17.0.tar.gz",
+    "sha256": "31ee8500d06d6502ce1ec0b7ded1c5aa8e8f3401bbe37ccd78d6153d859d8f3c",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/ffnvcodec-f205307.tar.gz",
+    "component": "ffnvcodec",
+    "revision": "n13.1.15.0-4-gf205307",
+    "origin": "https://codeload.github.com/FFmpeg/nv-codec-headers/tar.gz/f205307",
+    "sha256": "3137af4a10a146e91e76944aa43df73a12c023ed42091d96aebe500c6b42fe11",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "include/ffnvcodec/nvEncodeAPI.h"
+    ]
+  },
+  {
+    "archive": "components/freetype-dbb00e52.tar.gz",
+    "component": "freetype",
+    "revision": "VER-2-15-0-30-gdbb00e52",
+    "origin": "https://codeload.github.com/freetype/freetype/tar.gz/dbb00e52",
+    "sha256": "e98f49562905f7dcb7976dc74d8ad1d2a44431ef79e5f103cfaab354a16c159e",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE.TXT",
+      "docs/FTL.TXT",
+      "docs/GPLv2.TXT"
+    ]
+  },
+  {
+    "archive": "components/fribidi-v1.0.18.tar.gz",
+    "component": "fribidi",
+    "revision": "v1.0.18",
+    "origin": "https://codeload.github.com/fribidi/fribidi/tar.gz/v1.0.18",
+    "sha256": "01f15887e32a9d84503121e2da031f166ac07ca8e0c350aef2dbbeaad0f75b1d",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "components/game-music-emu-8238afd.tar.gz",
+    "component": "game-music-emu",
+    "revision": "0.6.3-250-g8238afd",
+    "origin": "https://codeload.github.com/libgme/game-music-emu/tar.gz/8238afd",
+    "sha256": "d7d1a1c269af220b88ef73a89b880f659ee641f6e945aeda5a66f7a7fadf4201",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "license.gpl2.txt",
+      "license.txt"
+    ]
+  },
+  {
+    "archive": "components/gsm-1.0.24.tar.gz",
+    "component": "gsm",
+    "revision": "1.0.24-1",
+    "origin": "https://www.quut.com/gsm/gsm-1.0.24.tar.gz",
+    "sha256": "a3c40c6471928383f4abfcb2e8f24012a1f562be2f17b8d672145d5986681a92",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYRIGHT"
+    ]
+  },
+  {
+    "archive": "components/harfbuzz-7621b1cf.tar.gz",
+    "component": "harfbuzz",
+    "revision": "15.1.0-143-g7621b1cf",
+    "origin": "https://codeload.github.com/harfbuzz/harfbuzz/tar.gz/7621b1cf",
+    "sha256": "a8a632f50b39ac920b9ae0064ee42dd9845a88e9eaf7c19a77e2c0ca6328ed0e",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "components/idna-3.20.tar.gz",
+    "component": "idna",
+    "revision": "3.20",
+    "origin": "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz",
+    "sha256": "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "archive": "components/lame-4.0.tar.gz",
+    "component": "lame",
+    "revision": "4.0-1",
+    "origin": "https://downloads.sourceforge.net/project/lame/lame/4.0/lame-4.0.tar.gz",
+    "sha256": "3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING",
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/libass-21b5a54.tar.gz",
+    "component": "libass",
+    "revision": "0.17.5-25-g21b5a54",
+    "origin": "https://codeload.github.com/libass/libass/tar.gz/21b5a54",
+    "sha256": "de53c3f23e31028a4c1628910ac22748531f3d80fff67b97f3920b22735ac117",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "components/libssh-0.12.2.tar.xz",
+    "component": "libssh",
+    "revision": "0.12.2-1",
+    "origin": "https://www.libssh.org/files/0.12/libssh-0.12.2.tar.xz",
+    "sha256": "49560f677d96e3706a904ac2de1116e25f3680937d51e5c92198fcba4a1c1e9f",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "components/libvo-amrwbenc-884dd24.tar.gz",
+    "component": "libvo-amrwbenc",
+    "revision": "v0.1.3-7-g884dd24",
+    "origin": "https://codeload.github.com/mstorsjo/vo-amrwbenc/tar.gz/884dd24",
+    "sha256": "9101dc94cae04c1f87e7b360bea7d8a6677f086581543c7e359473a3aeb4b863",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING",
+      "NOTICE",
+      "amrwbenc/NOTICE",
+      "common/NOTICE"
+    ]
+  },
+  {
+    "archive": "components/libvpl-412c5cf.tar.gz",
+    "component": "libvpl",
+    "revision": "v2.17.0-2-g412c5cf",
+    "origin": "https://codeload.github.com/intel/libvpl/tar.gz/412c5cf",
+    "sha256": "bfee251e949d743daae37ab9835ae4cc20dc30509fe87e8731ca2f164750137c",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/libwebp-7c382bd.tar.gz",
+    "component": "libwebp",
+    "revision": "v1.6.0-398-g7c382bd",
+    "origin": "https://codeload.github.com/webmproject/libwebp/tar.gz/7c382bd",
+    "sha256": "adafeea99cf030ceb2bd6fe89267410abf33785690a08ef0e05044c8bebc617e",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING",
+      "PATENTS"
+    ]
+  },
+  {
+    "archive": "components/macholib-1.16.4.tar.gz",
+    "component": "macholib",
+    "revision": "1.16.4",
+    "origin": "https://files.pythonhosted.org/packages/10/2f/97589876ea967487978071c9042518d28b958d87b17dceb7cdc1d881f963/macholib-1.16.4.tar.gz",
+    "sha256": "f408c93ab2e995cd2c46e34fe328b130404be143469e41bc366c807448979362",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/msys2-libssh-recipe-0.12.2-1-f530dd351563998f95b7c818d1a17f02009e5b82.tar.gz",
+    "component": "msys2-libssh-recipe-0.12.2-1",
+    "revision": "f530dd351563998f95b7c818d1a17f02009e5b82",
+    "origin": "https://codeload.github.com/msys2/MINGW-packages/tar.gz/f530dd351563998f95b7c818d1a17f02009e5b82",
+    "sha256": "b4eb95d87f5138f9da569bd1dae730f2b931b6ec5d10be925c61823bd74e826a",
+    "binary": "MSYS2 recipes",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/msys2-recipes-at-build-date-9ad83c84c9642128f5ecbec595be052407708904.tar.gz",
+    "component": "msys2-recipes-at-build-date",
+    "revision": "9ad83c84c9642128f5ecbec595be052407708904",
+    "origin": "https://codeload.github.com/msys2/MINGW-packages/tar.gz/9ad83c84c9642128f5ecbec595be052407708904",
+    "sha256": "9f67d267196f463478e3b5c78610df3023bd604c9774e1e6e3d0cc212ae1e0b5",
+    "binary": "MSYS2 recipes",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/mutagen-1.48.1.tar.gz",
+    "component": "mutagen",
+    "revision": "1.48.1",
+    "origin": "https://files.pythonhosted.org/packages/df/70/1675da133ea92227da41bf5b24e1c66be597ff736a1533ade41da986852f/mutagen-1.48.1.tar.gz",
+    "sha256": "8f95637ab9f6f305cec6bd1294e197debe207998e3e068596563c74f86b0a173",
+    "binary": "yt-dlp",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "components/openal-soft-255a0e2785.tar.gz",
+    "component": "openal-soft",
+    "revision": "255a0e2785",
+    "origin": "https://codeload.github.com/kcat/openal-soft/tar.gz/255a0e2785",
+    "sha256": "e5b4bb4dbc2c5e6dcbe13a72c749cfd3e7ad2d09a0fee3312b65f28f4dd8fbd4",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING",
+      "LICENSE-pffft",
+      "LICENSE.Apache-2.0.txt",
+      "LICENSE.BSD-3-Clause.txt",
+      "fmt-11.2.0/LICENSE",
+      "gsl/LICENSE"
+    ]
+  },
+  {
+    "archive": "components/opencore-amr-0.1.6.tar.gz",
+    "component": "opencore-amr",
+    "revision": "0.1.6-1",
+    "origin": "https://downloads.sourceforge.net/project/opencore-amr/opencore-amr/opencore-amr-0.1.6.tar.gz",
+    "sha256": "483eb4061088e2b34b358e47540b5d495a96cd468e361050fae615b1809dc4a1",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE",
+      "opencore/NOTICE"
+    ]
+  },
+  {
+    "archive": "components/openjpeg2-v2.5.4.tar.gz",
+    "component": "openjpeg2",
+    "revision": "2.5.4-2",
+    "origin": "https://codeload.github.com/uclouvain/openjpeg/tar.gz/v2.5.4",
+    "sha256": "a695fbe19c0165f295a8531b1e4e855cd94d0875d2f88ec4b61080677e27188a",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/openmpt-8ec17a9c.tar.gz",
+    "component": "openmpt",
+    "revision": "libopenmpt-0.2.6774-beta20-11233-g8ec17a9c",
+    "origin": "https://codeload.github.com/OpenMPT/openmpt/tar.gz/8ec17a9c",
+    "sha256": "42734e9aa288ec88a1f5443a93ba985e8b460a54e3a6057939471d7627e7ab42",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/opus-0145a624.tar.gz",
+    "component": "opus",
+    "revision": "v1.6.1-101-g0145a624",
+    "origin": "https://codeload.github.com/xiph/opus/tar.gz/0145a624",
+    "sha256": "847cffcc9e96926058347f3af6d5c09c80512aee6368a2bc3ea8cfb492349f8e",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING",
+      "LICENSE_PLEASE_READ.txt"
+    ]
+  },
+  {
+    "archive": "components/packaging-26.4.tar.gz",
+    "component": "packaging",
+    "revision": "26.4",
+    "origin": "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz",
+    "sha256": "c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE",
+      "LICENSE.APACHE",
+      "LICENSE.BSD"
+    ]
+  },
+  {
+    "archive": "components/pefile-2024.8.26.tar.gz",
+    "component": "pefile",
+    "revision": "2024.8.26",
+    "origin": "https://files.pythonhosted.org/packages/03/4f/2750f7f6f025a1507cd3b7218691671eecfd0bbebebe8b39aa0fe1d360b8/pefile-2024.8.26.tar.gz",
+    "sha256": "3ff6c5d8b43e8c37bb6e6dd5085658d658a7a0bdcd20b6a07b1fcfc1c4e9d632",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/pycparser-3.12.tar.gz",
+    "component": "pycparser",
+    "revision": "3.12",
+    "origin": "https://files.pythonhosted.org/packages/cb/27/eeb9f307bf07060f3d9f9aa0fb8c15b01bdfded0a941e4b2719c7f94cacd/pycparser-3.12.tar.gz",
+    "sha256": "f03387877eab82ce01bbdfd0ba7252ee55a90b1c708d5129e2ce915475cf1db6",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/pycryptodomex-3.24.2.tar.gz",
+    "component": "pycryptodomex",
+    "revision": "3.24.2",
+    "origin": "https://files.pythonhosted.org/packages/f3/c2/f5855412372e47d635599a97c00cfcf9fc40accac9436a11bf9ded19f859/pycryptodomex-3.24.2.tar.gz",
+    "sha256": "e4dbc29e2575365d15e272f769329106277649aea081e2119cf43d66950f8f8f",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE.rst"
+    ]
+  },
+  {
+    "archive": "components/pyinstaller-7e66014fea8c7412071f0eec1e82fd3fc3fe5d37.tar.gz",
+    "component": "pyinstaller",
+    "revision": "7e66014fea8c7412071f0eec1e82fd3fc3fe5d37",
+    "origin": "https://codeload.github.com/pyinstaller/pyinstaller/tar.gz/7e66014fea8c7412071f0eec1e82fd3fc3fe5d37",
+    "sha256": "96fd4dda4c63d345837aa60b59082805b1e6b5a49ccc054de6bfe43cf468560b",
+    "binary": "yt-dlp",
+    "notices": [
+      "COPYING.txt"
+    ]
+  },
+  {
+    "archive": "components/pyinstaller-build-recipe-fb80868498eb86a6e82d73c57c8954987d7e0814.tar.gz",
+    "component": "pyinstaller-build-recipe",
+    "revision": "fb80868498eb86a6e82d73c57c8954987d7e0814",
+    "origin": "https://codeload.github.com/yt-dlp/Pyinstaller-Builds/tar.gz/fb80868498eb86a6e82d73c57c8954987d7e0814",
+    "sha256": "f8caa6bd34cb355efb70a69823db9bc5e608e0b79733d37d4fa1b11e4bb0e9d3",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/pyinstaller-hooks-contrib-2026.10.tar.gz",
+    "component": "pyinstaller-hooks-contrib",
+    "revision": "2026.10",
+    "origin": "https://files.pythonhosted.org/packages/45/87/9a32062fb1296b43e866ec78313f887e12b09e6bc344c694647856bcd907/pyinstaller_hooks_contrib-2026.10.tar.gz",
+    "sha256": "7e906c659522e592a1680f30f709ffb6333277141a695926aa7190592205c5e3",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/pywin32-ctypes-0.2.3.tar.gz",
+    "component": "pywin32-ctypes",
+    "revision": "0.2.3",
+    "origin": "https://files.pythonhosted.org/packages/85/9f/01a1a99704853cb63f253eea009390c88e7131c67e66a0a02099a8c917cb/pywin32-ctypes-0.2.3.tar.gz",
+    "sha256": "d162dc04946d704503b2edc4d55f3dba5c1d539ead017afa00142c38b9885755",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "archive": "components/requests-2.34.2.tar.gz",
+    "component": "requests",
+    "revision": "2.34.2",
+    "origin": "https://files.pythonhosted.org/packages/ac/c3/e2a2b89f2d3e2179abd6d00ebd70bff6273f37fb3e0cc209f48b39d00cbf/requests-2.34.2.tar.gz",
+    "sha256": "f288924cae4e29463698d6d60bc6a4da69c89185ad1e0bcc4104f584e960b9ed",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE",
+      "NOTICE"
+    ]
+  },
+  {
+    "archive": "components/rubberband-e4296ac.tar.gz",
+    "component": "rubberband",
+    "revision": "v4.0.0-2-ge4296ac",
+    "origin": "https://codeload.github.com/breakfastquay/rubberband/tar.gz/e4296ac",
+    "sha256": "f445adb67043b02f4799457aa21d54d586d3c18ac7a295cc64858193269b76b4",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "components/sdl-fda4ece27.tar.gz",
+    "component": "SDL",
+    "revision": "release-3.4.0-1837-gfda4ece27",
+    "origin": "https://codeload.github.com/libsdl-org/SDL/tar.gz/fda4ece27",
+    "sha256": "2bf88d7e24a434ac6334543120ad258385b890cfbdc76f7076aad9379786904f",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "archive": "components/setuptools-84.2.1.tar.gz",
+    "component": "setuptools",
+    "revision": "84.2.1",
+    "origin": "https://files.pythonhosted.org/packages/70/b3/c19426f783614d625699a4b247faf628ea9ab1db228674491767b417f9e1/setuptools-84.2.1.tar.gz",
+    "sha256": "3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/speex-09b569d.tar.gz",
+    "component": "speex",
+    "revision": "Speex-1.2.1-58-g09b569d",
+    "origin": "https://codeload.github.com/xiph/speex/tar.gz/09b569d",
+    "sha256": "6a7519fbc4f79b4910fb4e3eb1f5c4ab94ef92aa3e6d5704dc61968669537371",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "components/srt-80e0bc4.tar.gz",
+    "component": "srt",
+    "revision": "v1.5.7-25-g80e0bc4",
+    "origin": "https://codeload.github.com/Haivision/srt/tar.gz/80e0bc4",
+    "sha256": "686d9323b708bbc91557c8d8965d485bc5fbe15ded84aba6609506f29dbd3a33",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE",
+      "srtcore/api.cpp"
+    ]
+  },
+  {
+    "archive": "components/theora-28fd5ec.tar.gz",
+    "component": "theora",
+    "revision": "v1.2.0alpha1-224-g28fd5ec",
+    "origin": "https://codeload.github.com/xiph/theora/tar.gz/28fd5ec",
+    "sha256": "aff8f3fd9a28ddfaf3e85ed9d4e1f1ea063c64b09c8fa4129ec218aae89de212",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING",
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/urllib3-2.8.0.tar.gz",
+    "component": "urllib3",
+    "revision": "2.8.0",
+    "origin": "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz",
+    "sha256": "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "archive": "components/vaapi-f052e984.tar.gz",
+    "component": "vaapi",
+    "revision": "2.11.0.pre1-281-gf052e984",
+    "origin": "https://codeload.github.com/intel/libva/tar.gz/f052e984",
+    "sha256": "d3b3a37b0b2a62b2ade2bf5e878f8252962fd9177452e7e4e2a171e5786a54df",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "components/vapoursynth-dfe97e09.tar.gz",
+    "component": "vapoursynth",
+    "revision": "R82-2-gdfe97e09",
+    "origin": "https://codeload.github.com/vapoursynth/vapoursynth/tar.gz/dfe97e09",
+    "sha256": "54e89f1b7fe70c492c65535bc778a636cd69da646428f2f1d2aaf428608742c4",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING.LESSER"
+    ]
+  },
+  {
+    "archive": "components/vidstab-e2445c4.tar.gz",
+    "component": "vidstab",
+    "revision": "v1.1.0-291-ge2445c4",
+    "origin": "https://codeload.github.com/georgmartius/vid.stab/tar.gz/e2445c4",
+    "sha256": "2da8a4b945746647a6d9df0c2745475cf527832e75bbbb4a1ade25e7b8c23619",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING.LESSER",
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/vmaf-a6ed0f1.tar.gz",
+    "component": "vmaf",
+    "revision": "v3.2.1-71-ga6ed0f1",
+    "origin": "https://codeload.github.com/Netflix/vmaf/tar.gz/a6ed0f1",
+    "sha256": "69d107554e1e1f882641821d41720743d7d4c3fbf9f5510bcc733ef6c9f74c24",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/vorbis-1b75110b.tar.gz",
+    "component": "vorbis",
+    "revision": "v1.3.7-37-g1b75110b",
+    "origin": "https://codeload.github.com/xiph/vorbis/tar.gz/1b75110b",
+    "sha256": "95d38f6743258dcf9f223c6838cb831a89ca14dcf5724dc5e4fb525371fdd7c0",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "components/vpx-e019cffb8.tar.gz",
+    "component": "vpx",
+    "revision": "v1.17.0-100-ge019cffb8",
+    "origin": "https://codeload.github.com/webmproject/libvpx/tar.gz/e019cffb8",
+    "sha256": "006f95c1048510aaff87bbb2d34d1de287b34d2266e3da5b3519c20b90f46ccb",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE",
+      "PATENTS"
+    ]
+  },
+  {
+    "archive": "components/websockets-17.4.tar.gz",
+    "component": "websockets",
+    "revision": "17.4",
+    "origin": "https://files.pythonhosted.org/packages/75/79/590c5f0cc7d1661195aeefccb0e342b79f4c77d368d526d028821a390332/websockets-17.4.tar.gz",
+    "sha256": "09d3939b70df0c8ad2da145ebd50978bccaee1d565e838b0e7921a34d38571eb",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/x264-0480cb0.tar.gz",
+    "component": "x264",
+    "revision": "0.165.3223",
+    "origin": "https://codeload.github.com/mirror/x264/tar.gz/0480cb0",
+    "sha256": "8f3073feb4b98eba64f0439621cde77192d44799fd04018edb1cce80d7322bb9",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "components/x265-0aa41217.tar.gz",
+    "component": "x265",
+    "revision": "4.3-107-g0aa41217",
+    "origin": "https://codeload.github.com/Multicorewareinc/x265/tar.gz/0aa41217",
+    "sha256": "58f6e19533c771a923a82d52cda8f33b9ecbc3ec75e8475fc3cda49504bcb30a",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "components/xvidcore-1.3.7.tar.gz",
+    "component": "xvidcore",
+    "revision": "1.3.7-5",
+    "origin": "https://downloads.xvid.com/downloads/xvidcore-1.3.7.tar.gz",
+    "sha256": "abbdcbd39555691dd1c9b4d08f0a031376a3b211652c0d8b3b8aa9be1303ce2d",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/yt-dlp-build-2026.12.06.tar.gz",
+    "component": "yt-dlp-build",
+    "revision": "2026.12.06",
+    "origin": "https://codeload.github.com/yt-dlp/yt-dlp/tar.gz/2026.12.06",
+    "sha256": "65825784796e262e1d9e00b84918808df0d0df9653db62164856b634a0cf66e5",
+    "binary": "yt-dlp",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/zeromq-v4.3.5.tar.gz",
+    "component": "zeromq",
+    "revision": "4.3.5-5",
+    "origin": "https://codeload.github.com/zeromq/libzmq/tar.gz/v4.3.5",
+    "sha256": "6c972d1e6a91a0ecd79c3236f04cf0126f2f4dfbbad407d72b4606a7ba93f9c6",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "AUTHORS",
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "components/zimg-67e0603.tar.gz",
+    "component": "zimg",
+    "revision": "release-3.0.6-253-g67e0603",
+    "origin": "https://codeload.github.com/sekrit-twc/zimg/tar.gz/67e0603",
+    "sha256": "2db508300c38cdf2ccf5134ae0d165ad8a6f59667959163e73237f49283f421a",
+    "binary": "FFmpeg / ffprobe",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "curl-impersonate-1.0.5/brotli-v1.2.1.tar.gz",
+    "component": "BROTLI",
+    "revision": "v1.2.1",
+    "origin": "https://github.com/google/brotli/archive/refs/tags/v1.2.1.tar.gz",
+    "sha256": "98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f",
+    "binary": "yt-dlp / curl-cffi / curl-impersonate",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "curl-impersonate-1.0.5/boringssl-156c7b75ae9b8c3b3f847acf264f17594c3859fb.zip",
+    "component": "BORINGSSL",
+    "revision": "156c7b75ae9b8c3b3f847acf264f17594c3859fb",
+    "origin": "https://github.com/google/boringssl/archive/156c7b75ae9b8c3b3f847acf264f17594c3859fb.zip",
+    "sha256": "450e169b284697c6eafe523cb7679f4221fbe1a0993f773a566c33b188762844",
+    "binary": "yt-dlp / curl-cffi / curl-impersonate",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "curl-impersonate-1.0.5/nghttp2-nghttp2-1.63.0.tar.bz2",
+    "component": "NGHTTP2",
+    "revision": "nghttp2-1.63.0",
+    "origin": "https://github.com/nghttp2/nghttp2/releases/download/v1.63.0/nghttp2-1.63.0.tar.bz2",
+    "sha256": "607b174554d22a828bc532d1d734fe0f729b5d5ed207f2f12e96a62e83f29c55",
+    "binary": "yt-dlp / curl-cffi / curl-impersonate",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "curl-impersonate-1.0.5/ngtcp2-ngtcp2-1.20.0.tar.bz2",
+    "component": "NGTCP2",
+    "revision": "ngtcp2-1.20.0",
+    "origin": "https://github.com/ngtcp2/ngtcp2/releases/download/v1.20.0/ngtcp2-1.20.0.tar.bz2",
+    "sha256": "871ec97ad86803cf312901b0c393b0ee70163e25a87c9b2894d1234341ce4e97",
+    "binary": "yt-dlp / curl-cffi / curl-impersonate",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "curl-impersonate-1.0.5/nghttp3-nghttp3-1.15.0.tar.bz2",
+    "component": "NGHTTP3",
+    "revision": "nghttp3-1.15.0",
+    "origin": "https://github.com/ngtcp2/nghttp3/releases/download/v1.15.0/nghttp3-1.15.0.tar.bz2",
+    "sha256": "c6c491a52804814098e446630e6efc459afc0d3da7952ffe6cbdc0b3f99b2b62",
+    "binary": "yt-dlp / curl-cffi / curl-impersonate",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "curl-impersonate-1.0.5/zlib-zlib-1.3.1.tar.gz",
+    "component": "ZLIB",
+    "revision": "zlib-1.3.1",
+    "origin": "https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.gz",
+    "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23",
+    "binary": "yt-dlp / curl-cffi / curl-impersonate",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "curl-impersonate-1.0.5/zstd-zstd-1.5.7.tar.gz",
+    "component": "ZSTD",
+    "revision": "zstd-1.5.7",
+    "origin": "https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz",
+    "sha256": "eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3",
+    "binary": "yt-dlp / curl-cffi / curl-impersonate",
+    "notices": [
+      "LICENSE",
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "curl-impersonate-1.0.5/cares-c-ares-1.34.9.tar.gz",
+    "component": "CARES",
+    "revision": "c-ares-1.34.9",
+    "origin": "https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz",
+    "sha256": "9364b70a12eb59a06830fb488d9357f90100dff0d98b23ea3593a183d43e6f2f",
+    "binary": "yt-dlp / curl-cffi / curl-impersonate",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "archive": "curl-impersonate-1.0.5/curl-curl-8_23_0.tar.gz",
+    "component": "CURL",
+    "revision": "curl-8_23_0",
+    "origin": "https://github.com/curl/curl/archive/curl-8_23_0.tar.gz",
+    "sha256": "d0605d5883124ef5ae64c6d2b307e1417c482b362583b57491fdf37d9a99a792",
+    "binary": "yt-dlp / curl-cffi / curl-impersonate",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "rust-1.0.5/cssparser-0.38.0.crate",
+    "component": "cssparser",
+    "revision": "0.38.0",
+    "origin": "https://crates.io/api/v1/crates/cssparser/0.38.0/download",
+    "sha256": "11119743ad110e8c1bdccd930d7f5c30c99e5fc76a7b63ec9807e84eef0c5f59",
+    "binary": "4MAT / Cargo",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "rust-1.0.5/cssparser-macros-0.7.1.crate",
+    "component": "cssparser-macros",
+    "revision": "0.7.1",
+    "origin": "https://crates.io/api/v1/crates/cssparser-macros/0.7.1/download",
+    "sha256": "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a",
+    "binary": "4MAT / Cargo",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "rust-1.0.5/cx448-0.1.1.crate",
+    "component": "cx448",
+    "revision": "0.1.1",
+    "origin": "https://crates.io/api/v1/crates/cx448/0.1.1/download",
+    "sha256": "b4c0cf476284b03eb6c10e78787b21c7abb7d7d43cb2f02532ba6b831ed892fa",
+    "binary": "4MAT / Cargo",
+    "notices": []
+  },
+  {
+    "archive": "rust-1.0.5/dtoa-short-0.3.5.crate",
+    "component": "dtoa-short",
+    "revision": "0.3.5",
+    "origin": "https://crates.io/api/v1/crates/dtoa-short/0.3.5/download",
+    "sha256": "cd1511a7b6a56299bd043a9c167a6d2bfb37bf84a6dfceaba651168adfb43c87",
+    "binary": "4MAT / Cargo",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "archive": "rust-1.0.5/option-ext-0.2.0.crate",
+    "component": "option-ext",
+    "revision": "0.2.0",
+    "origin": "https://crates.io/api/v1/crates/option-ext/0.2.0/download",
+    "sha256": "04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d",
+    "binary": "4MAT / Cargo",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "archive": "rust-1.0.5/selectors-0.41.0.crate",
+    "component": "selectors",
+    "revision": "0.41.0",
+    "origin": "https://crates.io/api/v1/crates/selectors/0.41.0/download",
+    "sha256": "8322aebea94a6cc288ff884e8a49bdbceef60206c400c6c46d22e62fc4fd91a6",
+    "binary": "4MAT / Cargo",
+    "notices": []
+  },
+  {
+    "archive": "outils-1.0.5/NSIS-3.13-src.tar.bz2",
+    "component": "NSIS",
+    "revision": "3.13",
+    "origin": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.13/nsis-3.13-src.tar.bz2",
+    "sha256": "a8ffe024602d46b6d766f9e1ce30c324ad2a24daeacd3efc2642d436a0c157ac",
+    "binary": "NSIS",
+    "notices": [
+      "COPYING"
+    ]
+  },
+  {
+    "archive": "outils-1.0.5/nsis-tauri-utils-0.6.1.tar.gz",
+    "component": "nsis-tauri-utils",
+    "revision": "0.6.1",
+    "origin": "https://codeload.github.com/tauri-apps/nsis-tauri-utils/tar.gz/refs/tags/nsis_tauri_utils-v0.6.1",
+    "sha256": "e759e0a9cd22863fb00a67aa741645b66f838afbe308e95728552991eb97570e",
+    "binary": "NSIS",
+    "notices": [
+      "LICENSE_APACHE-2.0",
+      "LICENSE_MIT"
+    ]
+  },
+  {
+    "archive": "outils-1.0.5/CPython-sqlite-3.50.4.0.tar.gz",
+    "component": "CPython SQLite build",
+    "revision": "sqlite-3.50.4.0",
+    "origin": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/sqlite-3.50.4.0",
+    "sha256": "fb5ab81f27612b0a7b4861ba655906c76dc85ee969e7a4905d2075aff931e8d0",
+    "binary": "yt-dlp / CPython",
+    "notices": []
+  }
+]

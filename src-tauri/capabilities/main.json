@@ -1,0 +1,1 @@
+{"identifier":"main","description":"Commandes et événements de la fenêtre locale 4MAT","windows":["main"],"permissions":["allow-request","core:event:allow-listen","core:event:allow-unlisten"]}

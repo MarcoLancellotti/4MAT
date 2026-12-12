@@ -1,0 +1,13 @@
+{
+  "ytDlp": "2026.12.06",
+  "ejs": "0.9.0",
+  "deno": "2.9.9",
+  "ffmpeg": "9.1",
+  "architecture": "x86_64-pc-windows-msvc",
+  "sha256": {
+    "yt-dlp.exe": "ac8abef21e2c2a6a341cff7969b05497aad40390b22beb5ab1bd1cdcf8792df5",
+    "deno.exe": "0c4af03c7512cd49fb3133539a75d4df13359ea4dc60fbf0029c8303ec061b88",
+    "ffmpeg.exe": "ed8f66cb877087a96f5bbb40a2944f0e764f2ad8870d5cb647360d912e62bc07",
+    "ffprobe.exe": "df0199f606faa88e9ad192732a7c3987acfb647663534c297772e17730611a08"
+  }
+}
